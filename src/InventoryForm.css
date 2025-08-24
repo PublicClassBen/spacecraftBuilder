@@ -1,0 +1,39 @@
+.InventoryForm{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+}
+.tos-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+.InventoryForm input{
+    background-color: rgb(0, 0, 77);
+    color: whitesmoke;
+    height: 2rem;
+}
+
+#purpose {
+    height: 8rem;
+    align-items: flex-start;
+    background-color: rgb(0, 0, 77);
+    padding-top: .5rem;
+    resize: vertical; 
+    color: whitesmoke;
+}
+
+#submit {
+    width: 5rem;
+    border: 2px solid green;
+    align-self: flex-end;
+}
+
+#tos {
+     width: auto;
+     height: 2rem;
+     padding-left: 0rem;
+     padding-right: 0rem;
+}

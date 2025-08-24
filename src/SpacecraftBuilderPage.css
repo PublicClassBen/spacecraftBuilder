@@ -1,0 +1,8 @@
+.SpacecraftBuilderPage {
+    box-sizing: border-box;
+    padding-right: 3rem;
+    padding-left: 3rem;
+
+    width: 100%;
+    height: 100vh;
+}
